@@ -1,2 +1,3 @@
-Dashboard + Portfolio
+Dashboard + Portfolio 
+
 Asset/Stock Detail
