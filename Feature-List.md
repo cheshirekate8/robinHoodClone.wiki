@@ -7,6 +7,9 @@ Zorro, a Robin Hood clone, is an educational tool to give users the experience o
 * Logged in users are directed to their profile page which displays their Dashboard and Portfolio.
 * Logged out users are directed back to the splashpage.
 
+## 2. Hosting on Heroku
+
+## 3. Personal Portfolio
 
 * Dashboard + Portfolio 
 * Asset/Stock Detail
