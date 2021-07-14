@@ -12,7 +12,7 @@
 * As a User, I can buy and sell my stock
 
 ### Asset/Stock Detail
-* As a USER, I can view stock details
+* As a USER, I can view individual stock details
 
 ### Watchlist
 * As a USER, I can add stocks to my watchlist
