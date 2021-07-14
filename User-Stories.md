@@ -9,7 +9,7 @@
 * As a USER, I can view my watchlist which will include stocks that I have saved
 * As a USER, I can individually view my asset/stock balance
 * As a USER, I can click on my specific asset which will display the asset detail
-* As a User, I can buy and sell my stock
+* As a USER, I can buy and sell my stock
 
 ### Asset/Stock Detail
 * As a USER, I can view individual stock details
