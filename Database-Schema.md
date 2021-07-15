@@ -1,0 +1,1 @@
+![database schema](/home/jordyn/school/march/w20/robinHoodClone/images/dbSchema7.15.png)
