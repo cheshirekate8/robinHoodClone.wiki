@@ -4,6 +4,20 @@
 
 This web app uses the following routes to dynamically update the page to create a single page app feel for the user for specific features.
 
+### Users
+
+- An unregistered user can signup for an account via Signup Modal
+
+  - `POST /signup`
+
+- A registered user can login via a Login Modal.
+
+  - `POST /login`
+
+- A logged in user can logout to keep their information secure.
+
+  - `POST /logout`
+
 ### Watches
 
 - A logged in user may see all watches they have added to their watchlist, add a new stock, or delete a stock from that list.
