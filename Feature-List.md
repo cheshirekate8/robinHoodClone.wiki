@@ -11,5 +11,5 @@ Zorro, a Robin Hood clone, is an educational tool to give users the experience o
 
 ## 3. Personal Portfolio
 
-* Dashboard + Portfolio 
-* Asset/Stock Detail
+* A logged in user can see their watchlist, purchased stocks, and relevant news in their portfolio.
+* A logged in user can go to a stocks personal page to purchase or sell that stock.
