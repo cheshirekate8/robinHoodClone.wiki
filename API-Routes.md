@@ -12,7 +12,7 @@ This web app uses the following routes to dynamically update the page to create 
   - `POST /users/userId/watches`
   - `DELETE /watches/watchId`
 
-### transactions
+### Transactions
 
 - A logged in user may see their own transaction history, and they may post a new transaction. The users balance is updated upon transaction submission.
 
