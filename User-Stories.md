@@ -40,6 +40,7 @@
 * As a USER, I can view individual stock details
   * Click on my specific asset which will display the asset detail.
   * Click to buy the stock
+  * If I own stock, I can click to sell my shares.
 
 ### Watchlist
 * As a LOGGED IN USER, I can view my watchlist which will include stocks that I have saved.
