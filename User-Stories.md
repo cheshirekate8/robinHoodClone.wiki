@@ -1,6 +1,6 @@
+### Registration
 | User Story | Acceptance Criteria |
 | ----------- | ----------- |
-| Registration | Title       |
 | As a user, I can register for the application by entering my email, password, and confirming my password | * See a signup button |
 | Login | Text        |
 | Portfolio | Text        |
