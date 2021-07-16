@@ -1,3 +1,7 @@
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
 ### Registration
 * As a USER, I can register for the application by entering my email, password, and confirming my password.
 * At registration, I can choose my difficulty which affects my starting balance. Easy is $100,000, Medium is $10,000, Hard is $1,000.
