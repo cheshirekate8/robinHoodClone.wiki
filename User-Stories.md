@@ -1,10 +1,19 @@
-| ### User Story | ### Acceptance Criteria |
+| User Story | Acceptance Criteria |
 | ----------- | ----------- |
 | Registration | Title       |
-| Paragraph   | Text        |
+| As a user, I can register for the application by entering my email, password, and confirming my password | * See a signup button |
+| Login | Text        |
+| Portfolio | Text        |
+| Dashboard | Text        |
+| Stock Detail | Text        |
+| Watch List | Text        |
+| Stock Search | Text        |
+
+
+
 ### Registration
-* As a USER, I can register for the application by entering my email, password, and confirming my password.
-* At registration, I can choose my difficulty which affects my starting balance. Easy is $100,000, Medium is $10,000, Hard is $1,000.
+* As a USER, I can register for the application by entering my email, password, and confirming my password
+* At registration, I can choose my difficulty which affects my starting balance. Easy is $100,000, Medium is $10,000, Hard is $1,000
 
 ### Login
 * As a USER, I can log into the application by entering my email or username and password, and be instantly redirected to the user home page.
