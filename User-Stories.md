@@ -1,6 +1,6 @@
-| User Story | Acceptance Criteria |
+| ### User Story | ### Acceptance Criteria |
 | ----------- | ----------- |
-| Header      | Title       |
+| Registration | Title       |
 | Paragraph   | Text        |
 ### Registration
 * As a USER, I can register for the application by entering my email, password, and confirming my password.
