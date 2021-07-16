@@ -1,4 +1,4 @@
-| Syntax      | Description |
+| User Story | Acceptance Criteria |
 | ----------- | ----------- |
 | Header      | Title       |
 | Paragraph   | Text        |
