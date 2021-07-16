@@ -12,7 +12,7 @@
 | lastName   | string    | not null |
 | username   | string    | not null, unique |
 | hashedPassword | string    | not null |
-| balance    | string    | not null |
+| balance    | integer  | not null |
 | createdAt | datetime  | not null | 
 | updatedAt | datetime  | not null | 
 
@@ -26,7 +26,7 @@
 | id         | integer   | not null, pk |
 | userId     | integer   | not null, fk |
 | symbol     | string    | not null | 
-| shares     | int       | not null | 
+| shares     | integer   | not null | 
 | time       | datetime  | not null |
 | createdAt  | datetime  | not null | 
 | updatedAt  | datetime  | not null | 
